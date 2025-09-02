@@ -21,7 +21,7 @@ It centralizes `fact_claim` and `fact_payment`, connected to dimensions such as 
 This diagram explains the ETL pipeline as implemented in SQL Server using temporary tables.  
 It shows how claims are extracted, transformed, validated, and aggregated into the final `ClaimResults` table.
 
-![ETL Process Flow – SQL Script to ClaimResults](ETL_Process_Flow_SQL_Script_to_ClaimResults.png)
+[(ETL_Process_Flow_SQL_Script_to_ClaimResults.png)](https://github.com/jdardila12/LaSante/blob/main/Images/ETL%20Process%20Flow.png)
 
 ---
 

@@ -42,6 +42,8 @@ This diagram shows the modernized ETL architecture, highlighting each tool and i
   <img src="https://github.com/jdardila12/LaSante/blob/main/Images/ETL%20Architecture%20with%20Tools%20and%20Technologies.png" alt="ETL Architecture with Tools and Technologies" width="700"/>
 </p>
 
+https://github.com/jdardila12/LaSante/blob/main/Images/ETL%20Process%20Flow.png
+
 
 
 ---
